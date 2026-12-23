@@ -1,0 +1,57 @@
+Households in file: 19556 | with missing fies_raw: 617
+
+=== Q1.1 ===
+Districts with a share: 126
+Share range: 0.66% to 58.78%; median 12.33%
+
+=== Q1.2 ===
+Map units: 133 | receiving a value: 126
+Districts with fewer than 50 households: 7
+   Sherani (428): 26 households, share 1.9%
+   Duki (405): 37 households, share 19.0%
+   Shaheed Sikandar Abad (427): 37 households, share 13.5%
+   Lasbela (416): 43 households, share 5.5%
+   Kohlu (415): 44 households, share 2.3%
+   Awaran (401): 46 households, share 58.8%
+   Gwadar (406): 49 households, share 2.1%
+Not surveyed: Panjgur; Jhal Magsi; Chagai; Zhob; Musakhel; Azad Jammu and Kashmir; Gilgit-Baltistan
+
+=== Q2.1 ===
+Quantile breaks (upper bounds, %):      6.37, 9.72, 14.33, 21.06, 58.78
+Fisher-Jenks breaks (upper bounds, %):  7.49, 14.80, 23.03, 31.97, 58.78
+Quantile class counts:     [np.int64(26), np.int64(25), np.int64(25), np.int64(25), np.int64(25)]
+Fisher-Jenks class counts: [np.int64(34), np.int64(44), np.int64(31), np.int64(12), np.int64(5)]
+
+=== Q3.1 ===
+Households whose prov_code differs from map pslm_prov: 0
+   Khyber Pakhtunkhwa: 9.0%  (households with FIES: 3467)
+   Punjab (incl. Islamabad): 12.7%  (households with FIES: 9338)
+   Sindh: 13.8%  (households with FIES: 4255)
+   Balochistan: 20.9%  (households with FIES: 1879)
+Pakistan (surveyed areas): 12.9%
+Largest gaps from province average:
+   Awaran (Balochistan): 58.8% vs province 20.9% (gap +37.9, n=46)
+   Barkhan (Balochistan): 49.9% vs province 20.9% (gap +29.0, n=64)
+   Layyah (Punjab): 41.0% vs province 12.7% (gap +28.3, n=80)
+   Jaffarabad (Balochistan): 41.1% vs province 20.9% (gap +20.2, n=79)
+   Tank (Khyber Pakhtunkhwa): 28.8% vs province 9.0% (gap +19.8, n=55)
+   Sherani (Balochistan): 1.9% vs province 20.9% (gap -19.0, n=26)
+   Gwadar (Balochistan): 2.1% vs province 20.9% (gap -18.7, n=49)
+   Kohlu (Balochistan): 2.3% vs province 20.9% (gap -18.6, n=44)
+   range in Khyber Pakhtunkhwa: 0.7% (Khyber) to 28.8% (Tank)
+   range in Punjab (incl. Islamabad): 2.0% (Gujrat) to 41.0% (Layyah)
+   range in Sindh: 4.7% (Mir Pur Khas) to 32.0% (Kashmore)
+   range in Balochistan: 1.9% (Sherani) to 58.8% (Awaran)
+
+=== Q4.1 ===
+N = 33, k = 33, focus district = Attock (201), Punjab
+Share: 2.73%  | households in file: 209 (with FIES answered: 207)
+Class, quantile: 1 of 5 | class, Fisher-Jenks: 1 of 5
+Approx. 95% interval (Kish effective n): 0.4% to 5.1%  (SE 1.21 pp)
+Province (Punjab) share: 12.7%
+Rank among 126 districts (1 = lowest): 12
+
+=== Q5 ===
+Districts clearly above national share: 27 | clearly below: 35 | cannot tell: 64
+Median interval width (pp): 11.1
+Top quantile class spans 21.3% to 58.8% (25 districts)
